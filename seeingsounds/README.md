@@ -9,8 +9,15 @@ Seeing Sounds started as a song by [YeahMel](https://yeahmel.com), produced by S
 ## Principles
 
 - **Math first.** Visuals are driven by measurements of the audio, and the numbers have to add up.
-- **No AI-generated audio or images.** Making and editing music belongs to the artist and their DAW. Artwork comes from the artist.
-- **The artist decides.** The software measures and suggests. Creative judgment stays human.
+- **Pure creativity, fueled by an ultra learning machine.** Generative AI for images, video and audio is welcome. Describing what you want, in as much detail as you like, is a creative act, not a shortcut. AI generation follows these guardrails:
+  - **Off by default.** The artist turns it on for each project.
+  - **Labeled.** Anything AI-made is marked in the app and in the metadata of exported files.
+  - **Approved.** Nothing AI-made is used or exported until the artist approves it.
+  - **Separate from the math.** AI never changes the measurements. Beat grids, durations, pitch and energy always come from the deterministic engines.
+  - **Rights respected.** No cloning or imitating real people's voices or likenesses, and no inputs the artist doesn't have the rights to use.
+- **Your words and your voice stay yours.** Seeing Sounds never writes your lyrics word for word and never changes your voice to sound like someone else. It can give quick ideas: schemes, wordplay, timing, emphasis, conviction and enunciation. Mixing and editing still belong to the artist and their DAW.
+- **Creative focus first.** Before any suggestion, Seeing Sounds shows Mel's reminder in a yellow note: although these features are always available, Mel believes in pushing through any writer's block with pure creative focus.
+- **The artist decides.** You have the final say on what you write, record, produce and release.
 
 The full product definition is in [PROJECT_RECORD.md](PROJECT_RECORD.md).
 
@@ -106,6 +113,7 @@ On Windows, activate the environment with `.venv\Scripts\activate`.
 - [x] Local web app: upload a track and see the analysis
 - [ ] Audio plug-in: live key and tempo (started, CLAP)
 - [ ] Editable rules that map sound to color, motion, and type
+- [ ] AI images and video from a description, in the Seeing Sounds look
 - [ ] First public demo
 
 ## About the creator
